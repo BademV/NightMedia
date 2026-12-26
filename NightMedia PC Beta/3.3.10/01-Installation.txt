@@ -1,0 +1,75 @@
+﻿NightMedia PC Beta 3.3.10   |   Windows 11 x64
+Essai privé individuel. Merci de garder cette version pour toi.
+
+Si tu utilises déjà la bêta, ferme-la et conserve ton dossier d’installation
+pour retrouver tes réglages. Installe directement par-dessus la 3.3.9. N’utilise pas Clean Uninstall pour cette mise à jour.
+
+1. Extraire et vérifier
+
+Extrais tout le ZIP. Dans le dossier extrait, ouvre PowerShell et saisis
+
+    Get-FileHash .\NightMedia-Setup.exe -Algorithm SHA256
+
+Compare les 64 caractères avec SHA256.txt et l’empreinte que tu as reçue
+séparément. L’installateur n’est pas signé. En cas de différence ou d’alerte
+Windows, arrête l’installation et signale le message. Laisse les protections
+de Windows actives.
+
+2. Installer
+
+Ouvre NightMedia-Setup.exe. Garde le dossier proposé pour ton compte Windows.
+Si un outil manque, le bouton « Site officiel » ouvre la page correspondante.
+
+• WebView2 est nécessaire à l’affichage. S’il manque, installe le runtime
+  Evergreen x64 de Microsoft puis clique sur « Revérifier ».
+  https://developer.microsoft.com/microsoft-edge/webview2/
+• MPV est nécessaire pour lire les vidéos. Si besoin, choisis une version
+  Windows x64 indiquée sur https://mpv.io/installation/ et extrais tout
+  le dossier dans un emplacement fixe. Repère le fichier mpv.exe.
+• FFmpeg et FFprobe sont facultatifs. Ils servent aux aperçus et à l’analyse.
+  https://ffmpeg.org/download.html
+
+Clique sur « Installer et ouvrir ». Pour les prochains lancements, cherche
+« NightMedia Beta » dans le menu Démarrer.
+
+3. Faire un premier essai
+
+Choisis un pseudo. Dans « Tes dossiers », ajoute un dossier contenant quelques
+vidéos locales que tu as le droit de lire. Sélectionne mpv.exe si nécessaire.
+Dans « Tes services », clique sur « Passer cette étape », puis termine
+le tutoriel. Aucun compte en ligne, téléphone ou serveur n’est nécessaire.
+
+Lance une vidéo, vérifie le son et les sous-titres, puis quitte la lecture
+après une trentaine de secondes. Ouvre « Reprendre la lecture » et vérifie
+que la vidéo reprend au bon endroit.
+
+4. Désinstaller
+
+Ferme l’application. Ouvre Paramètres > Applications > Applications installées
+dans Windows et choisis NightMedia Beta. « Conserver mes données » est coché
+par défaut. Pour effacer ton profil PC, tes clés et ton historique de la bêta,
+choisis « Supprimer mes données personnelles » puis confirme. Les vidéos et
+sauvegardes manuelles restent à leur emplacement.
+
+Les mentions des composants tiers et les liens vers les sources MPL figurent
+dans Notices.txt, dans le dossier du programme installé.
+
+
+Repères pour la 3.3.10
+
+La Médiathèque est plus compacte et les saisons sont alignées. Dans
+Paramètres → Intégrations, ouvre Real-Debrid pour gérer les fichiers.
+
+Le tutoriel démarre sans attendre une seconde ouverture. Pour le revoir,
+ouvre Paramètres → Général → Relancer le tutoriel. Dans Tes services,
+le guide TMDB explique la recherche et la correction manuelles.
+
+Les onglets Apparence, Lecture et Intégrations regroupent les options.
+Médiathèque réunit Stockage et Fichiers. Les collections se chargent
+automatiquement au fil du défilement.
+
+Un manifeste enregistré et une connexion valide ne signifient pas que
+la recherche est activée. La fiche signale une recherche désactivée.
+Le test de connexion ne modifie pas cette préférence. Real-Debrid
+possède une commande d’ajout indépendante. Ne partage jamais les jetons
+ou le manifeste. Pour cet essai local, laisse les services désactivés.

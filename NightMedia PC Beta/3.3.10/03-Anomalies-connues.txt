@@ -1,0 +1,31 @@
+﻿NightMedia PC Beta 3.3.10   |   Limites et points à signaler
+
+• L’installateur n’est pas signé. Windows peut afficher un avertissement.
+  Si c’est le cas, arrête-toi et signale le texte de l’alerte.
+• MPV est fourni séparément. La bibliothèque peut s’ouvrir sans lui.
+  Si l’outil reste « Non détecté », sélectionne mpv.exe dans le tutoriel
+  ou les paramètres. Garde l’ensemble de son dossier après extraction.
+• Les aperçus et certaines informations techniques dépendent de FFmpeg
+  et FFprobe. Un emplacement inhabituel peut empêcher leur détection.
+• La désinstallation peut laisser une copie de l’utilitaire de retrait dans
+  le dossier temporaire de Windows. La conservation du profil est volontaire
+  et permet de retrouver tes réglages après réinstallation.
+• Les fonctions Mobile et serveur sont absentes de cette édition.
+
+• Si TMDB ne répond pas, certaines fiches peuvent conserver leurs initiales
+  ou s’afficher sans logo. Les fichiers locaux restent accessibles.
+
+Périmètre du test
+
+L’essai porte sur la lecture de tes fichiers locaux sous Windows 11 x64.
+Les services externes sont facultatifs et n’ont pas été validés avec des
+comptes réels. Laisse-les désactivés pour cet essai. Ne communique ni clé,
+ni mot de passe, ni adresse privée de configuration.
+
+Signale en particulier les alertes Windows, les problèmes de son, les
+sous-titres décalés ou une mauvaise position de reprise. Le fichier
+02-Signaler-un-probleme.txt indique les informations utiles.
+
+Validation locale uniquement pour cette mise à jour. Pas de nouvel essai VMware ni de validation sur le PC du testeur.
+
+Les collections dépendent de l’index quotidien de TMDB et des fiches disponibles. En cas d’indisponibilité, la sélection peut être réduite.

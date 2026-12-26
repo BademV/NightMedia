@@ -1,0 +1,28 @@
+﻿NightMedia PC Beta 3.3.10   |   Signaler un problème
+
+Envoie ce compte rendu en privé à la personne qui t’a remis NightMedia.
+Un message par problème suffit.
+
+• Date et heure approximatives
+• Version de Windows et de NightMedia
+• Étapes pour reproduire le problème, dans l’ordre
+• Ce que tu attendais et ce qui s’est passé
+• Texte exact de l’erreur et fréquence du problème
+• Pour la lecture, version de MPV, type de fichier, langue, sous-titres
+  et moment où le problème survient
+
+Si une capture est utile, recadre-la sur le problème. Masque les noms de comptes,
+les chemins de dossiers et les adresses. N’envoie jamais de vidéo personnelle,
+de base de données, de sauvegarde, de journal complet, de clé API ou de mot de passe.
+
+Si Windows affiche une alerte, note son texte et interromps l’installation.
+
+
+Rapport technique facultatif
+
+Dans Paramètres → Diagnostic, clique sur Exporter un rapport de diagnostic.
+Relis l’aperçu. Si tu es d’accord, choisis Enregistrer le ZIP puis confirme
+et choisis un nouveau nom. Rien n’est envoyé automatiquement.
+Le rapport contient des compteurs pour la session en cours. Génère-le après
+le problème, avant de quitter. Vérifie le fichier diagnostic.txt du ZIP
+avant tout partage privé.
