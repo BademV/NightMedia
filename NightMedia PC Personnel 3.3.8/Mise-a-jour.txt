@@ -1,0 +1,50 @@
+﻿NightMedia PC Personnel 3.3.8   |   Windows x64
+Usage personnel uniquement. Garder cet installateur hors du lot de la bêta.
+
+Avant de mettre à jour
+
+1. Ferme NightMedia et le gestionnaire du serveur. Laisse le serveur arrêté
+   jusqu’au moment où tu souhaites reprendre le partage mobile.
+2. Fais une sauvegarde à part de ton profil, de tes réglages WebView et du serveur.
+   Sous ton compte Windows, les trois dossiers à préserver, s’ils existent, sont
+   %LOCALAPPDATA%\NightMedia
+   %LOCALAPPDATA%\local.nightmedia.desktop
+   %LOCALAPPDATA%\NightMediaMobile
+   Garde ces copies confidentielles hors de tout dossier de transfert. Elles peuvent
+   contenir des identifiants. Conserve aussi ton installateur personnel précédent.
+3. Vérifie le fichier depuis PowerShell dans ce dossier.
+
+   Get-FileHash .\NightMedia-Personnel-Setup.exe -Algorithm SHA256
+
+   Compare l’empreinte au fichier SHA256.txt et à celle du rapport.
+   Cet installateur n’est pas signé. Conserve les protections de Windows.
+
+Mise à jour
+
+Ouvre NightMedia-Personnel-Setup.exe. Vérifie « PERSONNEL », le numéro 3.3.8
+et la mention de mise à jour sur place avant de continuer. Si une nouvelle
+installation est proposée à la place, arrête et vérifie le dossier d’origine.
+Aucune désinstallation préalable n’est nécessaire.
+
+Après l’ouverture, contrôle tes dossiers, tes favoris et ta progression.
+Paramètres > Serveur permet de démarrer le partage, puis de consulter les
+dossiers et appareils associés. Pour l’arrêter, ouvre Serveur > Réglages.
+Le serveur a été testé en local avec des appareils simulés. Le fonctionnement
+sur ton réseau, avec ton propre téléphone et tes appairages, reste à valider.
+
+La désinstallation conserve le profil par défaut. La suppression confirmée
+efface les données PC reconnues pour cette édition. Les sauvegardes manuelles,
+vidéos et appairages partagés avec le serveur restent en place.
+
+Gestionnaire du serveur
+Après le démarrage du serveur, fais un clic droit sur son icône près de
+l’horloge, éventuellement sous la flèche. Arrêter coupe le partage en gardant
+l’icône. Démarrer réactive le réseau local. Pour fermer complètement le
+gestionnaire avant une mise à jour, sélectionne « Quitter NightMedia Server ». Le double-clic affiche la fenêtre du gestionnaire.
+La croix de cette fenêtre la masque sans couper le partage. Pour rouvrir le
+gestionnaire seul, cherche NightMedia Server dans le menu Démarrer. Ce raccourci
+ne démarre pas le partage sans ton accord. Pour arrêter complètement le
+gestionnaire, clique sur « Quitter NightMedia Server ».
+
+Pour les fiches locales sans identifiant, le bouton de recherche des portraits
+envoie le titre à TMDB. Il ne modifie pas les fichiers locaux.
